@@ -1,0 +1,30 @@
+[
+  {
+    "ts": "2025-11-23T17:00:00.000Z",
+    "action": "click",
+    "selector": "#txtUsername",
+    "tag": "INPUT",
+    "value": "Admin"
+  },
+  {
+    "ts": "2025-11-23T17:00:02.000Z",
+    "action": "input",
+    "selector": "#txtPassword",
+    "tag": "INPUT",
+    "value": "admin123"
+  },
+  {
+    "ts": "2025-11-23T17:00:04.000Z",
+    "action": "click",
+    "selector": "button.login",
+    "tag": "BUTTON",
+    "value": null
+  },
+  {
+    "ts": "2025-11-23T17:00:10.000Z",
+    "action": "click",
+    "selector": "a.logout",
+    "tag": "A",
+    "value": null
+  }
+]

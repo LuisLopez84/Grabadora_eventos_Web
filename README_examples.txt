@@ -1,0 +1,1 @@
+In examples/ you have a sample JSON recording you can use to test the AutoGen backend.
